@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>我的每日新闻</title>
+</head>
+<body>
+    <h1>每日新闻加载中...</h1>
+    <div id="news-content"></div>
+    <script>
+        // 网页会自动去读取同目录下的 latest.json
+        fetch('latest.json?t=' + new Date().getTime())
+            .then(response => response.json())
+            .then(data => {
+                document.getElementById('news-content').innerHTML = '<pre>' + JSON.stringify(data, null, 2) + '</pre>';
+            })
+            .catch(error => {
+                document.getElementById('news-content').innerHTML = '数据加载失败，或者还没有生成数据。';
+            });
+    </script>
+</body>
+</html>
