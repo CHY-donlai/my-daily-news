@@ -1,11 +1,39 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-14 00:07",
+  "generated_at": "2026-12-14 20:51",
   "sections": [
     {
       "title": "国内时政",
       "color": "#C0392B",
       "items": [
+        {
+          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196080.html",
+          "title": "严守耕地红线 保障粮食安全（总书记的关切·落地的回响）",
+          "source": "人民日报",
+          "time": "2026-12-13",
+          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196080.html"
+        },
+        {
+          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196081.html",
+          "title": "攥紧中国种子 端稳中国饭碗（总书记的关切·落地的回响）",
+          "source": "人民日报",
+          "time": "2026-12-13",
+          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196081.html"
+        },
+        {
+          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196083.html",
+          "title": "​以中国式现代化新成就为世界发展提供新机遇",
+          "source": "人民日报",
+          "time": "2026-12-13",
+          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196083.html"
+        },
+        {
+          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196084.html",
+          "title": "中国航展，跨越三十载的“蓝天之约”",
+          "source": "人民日报",
+          "time": "2026-12-13",
+          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196084.html"
+        },
         {
           "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328698.shtml",
           "title": "珍爱和平 砥砺奋进——全国各地举行南京大屠杀死难者国家公祭日悼念活动",
@@ -579,34 +607,6 @@
           "source": "澎湃新闻",
           "time": "2026-12-13 02:11",
           "url": "https://www.thepaper.cn/newsDetail_forward_34677698"
-        },
-        {
-          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196080.html",
-          "title": "严守耕地红线 保障粮食安全（总书记的关切·落地的回响）",
-          "source": "人民日报",
-          "time": "2026-12-13",
-          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196080.html"
-        },
-        {
-          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196081.html",
-          "title": "攥紧中国种子 端稳中国饭碗（总书记的关切·落地的回响）",
-          "source": "人民日报",
-          "time": "2026-12-13",
-          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196081.html"
-        },
-        {
-          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196083.html",
-          "title": "​以中国式现代化新成就为世界发展提供新机遇",
-          "source": "人民日报",
-          "time": "2026-12-13",
-          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196083.html"
-        },
-        {
-          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196084.html",
-          "title": "中国航展，跨越三十载的“蓝天之约”",
-          "source": "人民日报",
-          "time": "2026-12-13",
-          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196084.html"
         }
       ]
     },
@@ -844,6 +844,13 @@
       "title": "财经政策",
       "color": "#1E7A46",
       "items": [
+        {
+          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196082.html",
+          "title": "着力推动经济转型发展",
+          "source": "人民日报",
+          "time": "2026-12-13",
+          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196082.html"
+        },
         {
           "id": "https://news.cctv.com/2026/12/13/ARTI29Mm5l5xO8Vva8iUl7PM261213.shtml",
           "title": "提质增效，明年乡村特色产业将迎新发展",
@@ -1270,13 +1277,6 @@
           "source": "澎湃新闻",
           "time": "2026-12-13 00:38",
           "url": "https://www.thepaper.cn/newsDetail_forward_34688541"
-        },
-        {
-          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196082.html",
-          "title": "着力推动经济转型发展",
-          "source": "人民日报",
-          "time": "2026-12-13",
-          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196082.html"
         }
       ]
     },
@@ -1284,6 +1284,13 @@
       "title": "地方新闻",
       "color": "#D35400",
       "items": [
+        {
+          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196085.html",
+          "title": "我国新增4个“最佳旅游乡村”",
+          "source": "人民日报",
+          "time": "2026-12-13",
+          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196085.html"
+        },
         {
           "id": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629194.html",
           "title": "湖北舰公众开放落幕，观众眼里全是不舍",
@@ -1451,13 +1458,6 @@
           "source": "经济日报",
           "time": "2026-12-13 06:03",
           "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328419.shtml"
-        },
-        {
-          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196085.html",
-          "title": "我国新增4个“最佳旅游乡村”",
-          "source": "人民日报",
-          "time": "2026-12-13",
-          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196085.html"
         }
       ]
     },
