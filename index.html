@@ -1,22 +1,1062 @@
 <!DOCTYPE html>
-<html>
+<html lang="zh-CN">
 <head>
-    <meta charset="utf-8">
-    <title>我的每日新闻</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="时政">
+  <meta name="theme-color" content="#C0392B">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20192%20192'%3E%3Crect%20width='192'%20height='192'%20rx='42'%20fill='%23C0392B'/%3E%3Cpath%20d='M48%2058a12%2012%200%200%201%2012-12h72a12%2012%200%200%201%2012%2012v50a12%2012%200%200%201-12%2012H84l-24%2020v-20H60a12%2012%200%200%201-12-12z'%20fill='%23fff'/%3E%3Cpath%20d='M68%2072h56M68%2088h56M68%20104h34'%20stroke='%23C0392B'%20stroke-width='8'%20stroke-linecap='round'/%3E%3C/svg%3E">
+  <title>每日时政</title>
+  <style>
+    :root {
+      --bg: #F6F6F6;
+      --card-bg: #FFFFFF;
+      --text-main: #1F1F1F;
+      --text-sub: #8A8A8A;
+      --divider: #EBEBEB;
+      --mark-bg: #FFF8E1;
+      --mark-accent: #F5A623;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* 注意：body 不能用 height:100%，否则粘性顶栏的可粘范围只有一屏，滚过一屏就失效 */
+    html {
+      height: 100%;
+    }
+
+    body {
+      min-height: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", "Microsoft YaHei", sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      color: var(--text-main);
+      background: var(--bg);
+      /* iOS 刘海/灵动岛 + 底部 Home 指示条 */
+      padding-top: constant(safe-area-inset-top);
+      padding-top: env(safe-area-inset-top);
+      padding-bottom: constant(safe-area-inset-bottom);
+      padding-bottom: env(safe-area-inset-bottom);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ===== 顶部固定栏 ===== */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(246, 246, 246, 0.92);
+      -webkit-backdrop-filter: saturate(180%) blur(16px);
+      backdrop-filter: saturate(180%) blur(16px);
+      border-bottom: 1px solid var(--divider);
+      /* 顶部安全区域（sticky 元素需要自己撑出空间） */
+      padding-top: constant(safe-area-inset-top);
+      padding-top: env(safe-area-inset-top);
+    }
+
+    .topbar-inner {
+      padding: 10px 16px 8px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .topbar-title {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .topbar-title h1 {
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .topbar-stats {
+      font-size: 12.5px;
+      color: var(--text-sub);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .topbar-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    /* "只看标记" 开关 */
+    .filter-toggle {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      color: var(--text-main);
+      user-select: none;
+      -webkit-user-select: none;
+      cursor: pointer;
+    }
+
+    .filter-toggle .switch {
+      width: 46px;
+      height: 27px;
+      border-radius: 27px;
+      background: #D9D9D9;
+      position: relative;
+      transition: background 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .filter-toggle .switch::after {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 3px;
+      width: 21px;
+      height: 21px;
+      border-radius: 50%;
+      background: #FFFFFF;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+      transition: transform 0.2s ease;
+    }
+
+    .filter-toggle.on .switch {
+      background: #C0392B;
+    }
+
+    .filter-toggle.on .switch::after {
+      transform: translateX(19px);
+    }
+
+    /* ===== 全部折叠/全部展开按钮 ===== */
+    .collapse-all-btn {
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.5;
+      padding: 3px 12px;
+      border-radius: 16px;
+      border: 1.5px solid #B9B9B9;
+      color: var(--text-sub);
+      background: transparent;
+      cursor: pointer;
+      -webkit-user-select: none;
+      user-select: none;
+      white-space: nowrap;
+    }
+
+    .collapse-all-btn:active {
+      background: rgba(0, 0, 0, 0.06);
+    }
+
+    /* ===== 刷新按钮 ===== */
+    .refresh-btn {
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1.5px solid #D5D5D5;
+      background: #FFFFFF;
+      color: #5A5A5A;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      position: relative;
+      transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+
+    .refresh-btn:active {
+      background: #EFEFEF;
+    }
+
+    .refresh-btn svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    /* 刷新中：图标匀速旋转 */
+    .refresh-btn.loading svg {
+      animation: spin 0.8s linear infinite;
+    }
+
+    .refresh-btn.loading {
+      color: #9A9A9A;
+      border-color: #E2E2E2;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    /* 检测到远端有新数据时：按钮变红 + 右上角小红点 */
+    .refresh-btn.has-update {
+      color: #C0392B;
+      border-color: #C0392B;
+    }
+
+    .refresh-btn.has-update::after {
+      content: "";
+      position: absolute;
+      top: -2px;
+      right: -2px;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #C0392B;
+      border: 2px solid var(--bg);
+    }
+
+    /* ===== 轻提示 ===== */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(28px + constant(safe-area-inset-bottom));
+      bottom: calc(28px + env(safe-area-inset-bottom));
+      transform: translate(-50%, 12px);
+      max-width: 88vw;
+      padding: 9px 16px;
+      border-radius: 20px;
+      background: rgba(31, 31, 31, 0.88);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+      color: #FFFFFF;
+      font-size: 14px;
+      line-height: 1.5;
+      text-align: center;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s;
+      z-index: 120;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.24);
+    }
+
+    .toast.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, 0);
+    }
+
+    /* ===== 分区导航栏 ===== */
+    .section-nav {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      max-width: 720px;
+      margin: 4px auto 0;
+      padding: 2px 16px 8px;
+    }
+
+    .section-nav::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-item {
+      flex-shrink: 0;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.5;
+      padding: 3px 12px;
+      border-radius: 16px;
+      border: 1.5px solid var(--c, #999999);
+      color: var(--c, #999999);
+      background: transparent;
+      cursor: pointer;
+      -webkit-user-select: none;
+      user-select: none;
+      white-space: nowrap;
+    }
+
+    .nav-item.active {
+      background: var(--c, #999999);
+      color: #FFFFFF;
+      border-color: var(--c, #999999);
+    }
+
+    /* ===== 回到顶部按钮 ===== */
+    .back-top {
+      position: fixed;
+      right: 16px;
+      bottom: calc(24px + constant(safe-area-inset-bottom));
+      bottom: calc(24px + env(safe-area-inset-bottom));
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(31, 31, 31, 0.78);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+      z-index: 90;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+    }
+
+    .back-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+    }
+
+    .back-top svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    /* ===== 主体内容 ===== */
+    .content {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 6px 16px calc(32px + constant(safe-area-inset-bottom));
+      padding-bottom: calc(32px + env(safe-area-inset-bottom));
+    }
+
+    .section {
+      margin-top: 28px;
+    }
+
+    .section:first-child {
+      margin-top: 14px;
+    }
+
+    .section-title {
+      font-size: 18px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .section-count {
+      font-size: 14px;
+      font-weight: 500;
+      opacity: 0.75;
+      margin-left: 2px;
+    }
+
+    /* 分区标题行：整行可点击折叠/展开 */
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding-left: 10px;
+      border-left: 4px solid currentColor;
+      margin-bottom: 12px;
+      line-height: 1.4;
+      cursor: pointer;
+      -webkit-user-select: none;
+      user-select: none;
+      -webkit-tap-highlight-color: rgba(0, 0, 0, 0.06);
+    }
+
+    .section-header .section-title {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .section-header .chev {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      opacity: 0.6;
+      transition: transform 0.3s ease;
+    }
+
+    .section.collapsed .chev {
+      transform: rotate(-90deg);
+    }
+
+    /* 折叠动画：grid 行高 1fr → 0fr 平滑过渡 */
+    .section-body {
+      display: grid;
+      grid-template-rows: 1fr;
+      transition: grid-template-rows 0.32s ease;
+    }
+
+    .section.collapsed .section-body {
+      grid-template-rows: 0fr;
+    }
+
+    .section-body-inner {
+      overflow: hidden;
+      min-height: 0;
+    }
+
+    /* ===== 新闻条目 ===== */
+    .news-item {
+      background: var(--card-bg);
+      border-radius: 12px;
+      padding: 14px 14px 14px 16px;
+      margin-bottom: 14px;      /* 条目之间留空行 */
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+      transition: background 0.15s ease;
+    }
+
+    /* 已标记：轻微高亮 + 左侧彩色竖线 */
+    .news-item.marked {
+      background: var(--mark-bg);
+      box-shadow: inset 3px 0 0 var(--mark-accent);
+    }
+
+    .news-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .news-title {
+      font-size: 16.5px;
+      font-weight: 600;
+      line-height: 1.55;
+      word-break: break-word;
+    }
+
+    .news-meta {
+      margin-top: 6px;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px 10px;
+      font-size: 13px;
+      color: var(--text-sub);
+    }
+
+    .news-meta .source {
+      color: #C0392B;
+      background: rgba(192, 57, 43, 0.08);
+      border-radius: 4px;
+      padding: 0 6px;
+      font-weight: 500;
+    }
+
+    .news-meta a {
+      color: #1F618D;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(31, 97, 141, 0.35);
+      padding-bottom: 1px;
+    }
+
+    /* ===== 标记按钮（星标） ===== */
+    .mark-btn {
+      flex-shrink: 0;
+      width: 38px;
+      height: 38px;
+      border: none;
+      background: transparent;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      margin-top: 2px;
+    }
+
+    .mark-btn:active {
+      background: rgba(0, 0, 0, 0.06);
+    }
+
+    .mark-btn svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .mark-btn .star-outline {
+      fill: none;
+      stroke: #B5B5B5;
+      stroke-width: 1.8;
+    }
+
+    .mark-btn .star-fill {
+      fill: var(--mark-accent);
+      stroke: var(--mark-accent);
+      stroke-width: 1.8;
+    }
+
+    .news-item.marked .star-outline { display: none; }
+    .news-item:not(.marked) .star-fill { display: none; }
+
+    /* ===== 状态占位 ===== */
+    .status-tip {
+      text-align: center;
+      color: var(--text-sub);
+      font-size: 15px;
+      padding: 60px 20px;
+    }
+
+    .empty-tip {
+      display: none;
+      text-align: center;
+      color: var(--text-sub);
+      font-size: 15px;
+      padding: 40px 20px;
+    }
+  </style>
 </head>
 <body>
-    <h1>每日新闻加载中...</h1>
-    <div id="news-content"></div>
-    <script>
-        // 网页会自动去读取同目录下的 latest.json
-        fetch('latest.json?t=' + new Date().getTime())
-            .then(response => response.json())
-            .then(data => {
-                document.getElementById('news-content').innerHTML = '<pre>' + JSON.stringify(data, null, 2) + '</pre>';
-            })
-            .catch(error => {
-                document.getElementById('news-content').innerHTML = '数据加载失败，或者还没有生成数据。';
-            });
-    </script>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-title">
+        <h1 id="dateTitle">每日时政</h1>
+        <button class="refresh-btn" id="refreshBtn" type="button" aria-label="刷新数据" title="刷新数据">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 1 1-2.49-6.01"/><path d="M20.5 3.5v5h-5"/></svg>
+        </button>
+      </div>
+      <div class="topbar-stats" id="stats">加载中…</div>
+      <div class="topbar-controls">
+        <div class="filter-toggle" id="filterToggle" role="switch" aria-checked="false" tabindex="0">
+          <span class="switch"></span>
+          <span>只看标记</span>
+        </div>
+        <button class="collapse-all-btn" id="collapseAllBtn" type="button" aria-label="切换全部分区的折叠状态">全部折叠</button>
+      </div>
+      <nav class="section-nav" id="sectionNav" aria-label="分区导航"></nav>
+    </div>
+  </header>
+
+  <main class="content" id="content">
+    <div class="status-tip" id="statusTip">正在加载今日时政…</div>
+    <div class="empty-tip" id="emptyTip">当前没有已标记的新闻</div>
+  </main>
+
+  <button class="back-top" id="backTop" aria-label="回到顶部" title="回到顶部">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var MARK_PREFIX = "mark_";
+      var SCROLL_KEY = "scrollPos_" + location.pathname;
+      var FILTER_KEY = "filterMarkedOnly";
+
+      var content = document.getElementById("content");
+      var dateTitle = document.getElementById("dateTitle");
+      var stats = document.getElementById("stats");
+      var statusTip = document.getElementById("statusTip");
+      var emptyTip = document.getElementById("emptyTip");
+      var filterToggle = document.getElementById("filterToggle");
+      var collapseAllBtn = document.getElementById("collapseAllBtn");
+      var sectionNav = document.getElementById("sectionNav");
+      var backTop = document.getElementById("backTop");
+      var refreshBtn = document.getElementById("refreshBtn");
+      var toastEl = document.getElementById("toast");
+      var topbar = document.querySelector(".topbar");
+
+      var newsData = null;        // 原始数据
+      var markedOnly = false;     // 只看标记
+      var renderedSections = [];  // 本次渲染出的分区元素 [{el, title, color}]
+      var navLinks = [];          // 导航按钮与分区的对应 [{btn, sec}]
+      var currentSpyIdx = -1;     // 当前高亮的分区下标
+
+      // ---------- localStorage 封装 ----------
+      function getMark(id) {
+        try { return localStorage.getItem(MARK_PREFIX + id) === "1"; }
+        catch (e) { return false; }
+      }
+      function setMark(id, value) {
+        try {
+          if (value) localStorage.setItem(MARK_PREFIX + id, "1");
+          else localStorage.removeItem(MARK_PREFIX + id);
+        } catch (e) { /* 忽略存储异常（如隐私模式） */ }
+      }
+      function isCollapsed(title) {
+        try { return localStorage.getItem("collapsed_" + title) === "1"; }
+        catch (e) { return false; }
+      }
+      function setCollapsed(title, value) {
+        try {
+          if (value) localStorage.setItem("collapsed_" + title, "1");
+          else localStorage.removeItem("collapsed_" + title);
+        } catch (e) { /* 忽略存储异常 */ }
+      }
+
+      // ---------- 渲染 ----------
+      function esc(str) {
+        return String(str == null ? "" : str)
+          .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+      }
+
+      function buildItem(item) {
+        var el = document.createElement("article");
+        el.className = "news-item" + (getMark(item.id) ? " marked" : "");
+        el.dataset.id = item.id;
+
+        var body = document.createElement("div");
+        body.className = "news-body";
+
+        var title = document.createElement("div");
+        title.className = "news-title";
+        title.textContent = item.title;
+        body.appendChild(title);
+
+        var meta = document.createElement("div");
+        meta.className = "news-meta";
+
+        if (item.source) {
+          var src = document.createElement("span");
+          src.className = "source";
+          src.textContent = item.source;
+          meta.appendChild(src);
+        }
+        if (item.time) {
+          var time = document.createElement("span");
+          time.textContent = item.time;
+          meta.appendChild(time);
+        }
+        if (item.url) {
+          var link = document.createElement("a");
+          link.href = item.url;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          link.textContent = "原文";
+          meta.appendChild(link);
+        }
+        body.appendChild(meta);
+
+        var btn = document.createElement("button");
+        btn.className = "mark-btn";
+        btn.setAttribute("aria-label", "标记这条新闻");
+        btn.innerHTML =
+          '<svg viewBox="0 0 24 24" class="star-outline"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1-5.4-3-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></svg>' +
+          '<svg viewBox="0 0 24 24" class="star-fill"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1-5.4-3-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></svg>';
+
+        btn.addEventListener("click", function () {
+          var nowMarked = !el.classList.contains("marked");
+          el.classList.toggle("marked", nowMarked);
+          setMark(item.id, nowMarked);
+          btn.setAttribute("aria-label", nowMarked ? "取消标记" : "标记这条新闻");
+          updateStats();
+          if (markedOnly && !nowMarked) {
+            // 只看标记模式下取消标记 → 该条目隐藏
+            el.style.display = "none";
+            checkEmpty();
+          }
+        });
+
+        el.appendChild(body);
+        el.appendChild(btn);
+        return el;
+      }
+
+      function render() {
+        // 清空旧内容（保留状态占位元素之外的内容）
+        var nodes = Array.prototype.slice.call(content.children);
+        nodes.forEach(function (n) {
+          if (n !== statusTip && n !== emptyTip) content.removeChild(n);
+        });
+
+        if (!newsData) return;
+
+        renderedSections = [];
+
+        newsData.sections.forEach(function (section) {
+          var visible = section.items.filter(function (it) {
+            return !markedOnly || getMark(it.id);
+          });
+          if (visible.length === 0) return; // 该分区无可见条目则不显示分区
+
+          var sec = document.createElement("section");
+          sec.className = "section" + (isCollapsed(section.title) ? " collapsed" : "");
+
+          // 标题行：标题 + 条目数 + 折叠图标，整行可点击
+          var header = document.createElement("header");
+          header.className = "section-header";
+          header.style.color = section.color || "#C0392B";
+          header.setAttribute("role", "button");
+          header.setAttribute("tabindex", "0");
+          header.setAttribute("aria-expanded", isCollapsed(section.title) ? "false" : "true");
+
+          var h2 = document.createElement("h2");
+          h2.className = "section-title";
+          h2.textContent = section.title;
+          var count = document.createElement("span");
+          count.className = "section-count";
+          count.textContent = "（" + (markedOnly ? visible.length : section.items.length) + "）";
+          h2.appendChild(count);
+          header.appendChild(h2);
+
+          var chev = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+          chev.setAttribute("class", "chev");
+          chev.setAttribute("viewBox", "0 0 24 24");
+          chev.innerHTML = '<path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>';
+          header.appendChild(chev);
+
+          // 条目包在 section-body 里做折叠动画
+          var body = document.createElement("div");
+          body.className = "section-body";
+          var inner = document.createElement("div");
+          inner.className = "section-body-inner";
+
+          visible.forEach(function (item) {
+            inner.appendChild(buildItem(item));
+          });
+          body.appendChild(inner);
+
+          header.addEventListener("click", function () {
+            var collapsed = sec.classList.toggle("collapsed");
+            setCollapsed(section.title, collapsed);
+            header.setAttribute("aria-expanded", collapsed ? "false" : "true");
+            updateCollapseAllBtn();
+            scheduleSpyUpdate();
+          });
+          header.addEventListener("keydown", function (e) {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              header.click();
+            }
+          });
+
+          sec.appendChild(header);
+          sec.appendChild(body);
+          content.appendChild(sec);
+          renderedSections.push({ el: sec, title: section.title, color: section.color || "#C0392B" });
+        });
+
+        buildNav();
+        updateStats();
+        updateCollapseAllBtn();
+        checkEmpty();
+      }
+
+      function checkEmpty() {
+        var hasVisible = content.querySelector(".news-item") !== null;
+        emptyTip.style.display = hasVisible ? "none" : "block";
+        emptyTip.textContent = markedOnly
+          ? "当前没有已标记的新闻"
+          : "今日暂无内容";
+      }
+
+      function updateStats() {
+        if (!newsData) return;
+        var markedCount = 0;
+        newsData.sections.forEach(function (s) {
+          s.items.forEach(function (it) { if (getMark(it.id)) markedCount++; });
+        });
+        var total = newsData.sections.reduce(function (n, s) { return n + s.items.length; }, 0);
+        // 更新时间：数据里有 generated_at 就显示，没有则显示"更新时间未知"，不报错
+        var genText = (newsData.generated_at && String(newsData.generated_at).trim())
+          ? "更新于 " + newsData.generated_at
+          : "更新时间未知";
+        stats.textContent = genText + " ｜ 共 " + total + " 条 ｜ 已标记 " + markedCount + " 条";
+      }
+
+      // ---------- 分区导航 ----------
+      function buildNav() {
+        sectionNav.innerHTML = "";
+        navLinks = [];
+        currentSpyIdx = -1;
+
+        renderedSections.forEach(function (s) {
+          var b = document.createElement("button");
+          b.className = "nav-item";
+          b.type = "button";
+          b.style.setProperty("--c", s.color);
+          b.textContent = s.title;
+          b.addEventListener("click", function () {
+            // 目标分区处于折叠状态时先展开（展开只向下增高，不影响落点）
+            if (s.el.classList.contains("collapsed")) {
+              s.el.classList.remove("collapsed");
+              setCollapsed(s.title, false);
+              var h = s.el.querySelector(".section-header");
+              if (h) h.setAttribute("aria-expanded", "true");
+              scheduleSpyUpdate();
+            }
+            scrollToSection(s.el);
+          });
+          sectionNav.appendChild(b);
+          navLinks.push({ btn: b, sec: s.el });
+        });
+
+        updateSpy();
+      }
+
+      // 平滑滚动到分区，预留顶部导航栏高度避免遮挡
+      function scrollToSection(secEl) {
+        var topbarH = topbar.offsetHeight;
+        var y = secEl.getBoundingClientRect().top + window.scrollY - topbarH - 6;
+        if (y < 0) y = 0;
+        window.scrollTo({ top: y, behavior: "smooth" });
+      }
+
+      // 滚动侦测：高亮当前所在分区
+      function updateSpy() {
+        if (!navLinks.length) return;
+        var topbarH = topbar.offsetHeight;
+        var probe = window.scrollY + topbarH + 40;
+        var idx = 0;
+        for (var i = 0; i < navLinks.length; i++) {
+          if (navLinks[i].sec.offsetTop <= probe) idx = i;
+        }
+        // 快到底部时高亮最后一个分区
+        var nearBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 80;
+        if (nearBottom) idx = navLinks.length - 1;
+
+        if (idx !== currentSpyIdx) {
+          currentSpyIdx = idx;
+          navLinks.forEach(function (n, j) {
+            n.btn.classList.toggle("active", j === idx);
+          });
+          // 让高亮按钮在导航栏里居中显示（只横向滚动导航栏，不动页面）
+          var activeBtn = navLinks[idx].btn;
+          var navRect = sectionNav.getBoundingClientRect();
+          var btnRect = activeBtn.getBoundingClientRect();
+          var target = sectionNav.scrollLeft + (btnRect.left - navRect.left) - (navRect.width - btnRect.width) / 2;
+          try {
+            sectionNav.scrollTo({ left: Math.max(0, target), behavior: "smooth" });
+          } catch (e) { /* 老浏览器忽略 */ }
+        }
+      }
+
+      // 折叠/展开动画会改变页面高度，动画结束后需重算一次高亮
+      var spyTimer = null;
+      function scheduleSpyUpdate() {
+        if (spyTimer) clearTimeout(spyTimer);
+        spyTimer = setTimeout(updateSpy, 360);
+      }
+
+      // ---------- 回到顶部 ----------
+      backTop.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      // ---------- 全部折叠/全部展开 ----------
+      function updateCollapseAllBtn() {
+        if (!renderedSections.length) return;
+        var allCollapsed = renderedSections.every(function (s) {
+          return s.el.classList.contains("collapsed");
+        });
+        collapseAllBtn.textContent = allCollapsed ? "全部展开" : "全部折叠";
+      }
+
+      collapseAllBtn.addEventListener("click", function () {
+        if (!renderedSections.length) return;
+        // 有任意一个分区展开 → 全部折叠；全已折叠 → 全部展开
+        var toCollapsed = renderedSections.some(function (s) {
+          return !s.el.classList.contains("collapsed");
+        });
+        renderedSections.forEach(function (s) {
+          s.el.classList.toggle("collapsed", toCollapsed);
+          setCollapsed(s.title, toCollapsed);
+          var h = s.el.querySelector(".section-header");
+          if (h) h.setAttribute("aria-expanded", toCollapsed ? "false" : "true");
+        });
+        updateCollapseAllBtn();
+        scheduleSpyUpdate();
+      });
+
+      // ---------- 只看标记开关 ----------
+      var preFilterY = 0;               // 开启"只看标记"前的位置，关闭时回到这里
+      function setFilter(on) {
+        // 开启筛选后内容可能变少、scrollY 被浏览器压到 0，所以关闭时要用开启前记录的位置
+        var keepY = on ? window.scrollY : preFilterY;
+        if (on) preFilterY = window.scrollY;
+        markedOnly = on;
+        filterToggle.classList.toggle("on", on);
+        filterToggle.setAttribute("aria-checked", on ? "true" : "false");
+        try { sessionStorage.setItem(FILTER_KEY, on ? "1" : "0"); } catch (e) {}
+        renderKeepingScroll(keepY);
+      }
+
+      filterToggle.addEventListener("click", function () {
+        setFilter(!markedOnly);
+      });
+      filterToggle.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          setFilter(!markedOnly);
+        }
+      });
+
+      // ---------- 滚动位置保持 ----------
+      function saveScroll() {
+        if (suppressScrollSave) return;
+        try { sessionStorage.setItem(SCROLL_KEY, String(window.scrollY)); } catch (e) {}
+      }
+      function restoreScroll() {
+        var y = 0;
+        try { y = parseInt(sessionStorage.getItem(SCROLL_KEY) || "0", 10) || 0; } catch (e) {}
+        window.scrollTo(0, y);
+      }
+      window.addEventListener("scroll", function () {
+        saveScroll();
+        updateSpy();
+        backTop.classList.toggle("show", window.scrollY > 500);
+      }, { passive: true });
+      window.addEventListener("pagehide", saveScroll);
+
+      // ---------- 数据加载 / 刷新 ----------
+      var DATA_URL = "data/latest.json";
+      var loading = false;
+      var pendingData = null;   // 后台静默检查到的新数据（等用户点击后才套用）
+      var toastTimer = null;
+      var lastCheck = 0;
+      var suppressScrollSave = false;  // 重渲染期间禁止滚动事件写脏位置缓存
+      var scrollSaveTimer = null;
+
+      function toast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.classList.remove("show");
+        }, 2400);
+      }
+
+      // 把数据写进页面（标记/折叠状态存在 localStorage，会自动保留）
+      function applyData(data) {
+        var isFirst = !newsData;
+        var keepY = window.scrollY;
+        newsData = data;
+        if (data.date) {
+          var d = data.date.split("-");
+          dateTitle.textContent = parseInt(d[1], 10) + "月" + parseInt(d[2], 10) + "日 · 每日时政";
+        }
+        statusTip.style.display = "none";
+
+        if (isFirst) {
+          render();
+          restoreScroll();          // 首次进入：恢复上次浏览位置
+          return;
+        }
+        renderKeepingScroll(keepY); // 刷新：停在当前正在看的位置
+      }
+
+      // 重渲染并保持滚动位置。渲染会清空 DOM，浏览器会临时钳制 scrollY
+      // 并触发 scroll 事件，因此期间屏蔽写入、结束后再回写正确位置。
+      function renderKeepingScroll(keepY) {
+        render();
+        suppressScrollSave = true;
+        window.scrollTo(0, keepY);
+        requestAnimationFrame(function () { window.scrollTo(0, keepY); });
+        if (scrollSaveTimer) clearTimeout(scrollSaveTimer);
+        scrollSaveTimer = setTimeout(function () {
+          window.scrollTo(0, keepY);   // 折叠动画（0.32s）结束后再校准一次
+          try { sessionStorage.setItem(SCROLL_KEY, String(window.scrollY)); } catch (e) {}
+          suppressScrollSave = false;
+        }, 380);
+      }
+
+      // 拉取数据。silent=true 时只检测、不打断当前阅读
+      function loadData(opts) {
+        opts = opts || {};
+        if (loading) return Promise.resolve(null);
+        loading = true;
+        if (!opts.silent) {
+          refreshBtn.classList.add("loading");
+          refreshBtn.disabled = true;
+        }
+
+        // 时间戳参数：同时绕过浏览器缓存与 CDN 缓存，确保拿到刚部署的 latest.json
+        return fetch(DATA_URL + "?t=" + Date.now(), { cache: "no-store" })
+          .then(function (res) {
+            if (!res.ok) throw new Error("HTTP " + res.status);
+            return res.json();
+          })
+          .then(function (data) {
+            var newGen = data.generated_at || "";
+            var oldGen = (newsData && newsData.generated_at) || "";
+
+            if (opts.silent) {
+              // 静默检查：有新内容只提示，不重排页面
+              if (newGen && newGen !== oldGen) {
+                pendingData = data;
+                refreshBtn.classList.add("has-update");
+                refreshBtn.setAttribute("aria-label", "有新内容，点击刷新");
+                toast("有新内容（更新于 " + newGen + "），点右上角刷新");
+              }
+              return data;
+            }
+
+            pendingData = null;
+            refreshBtn.classList.remove("has-update");
+            refreshBtn.setAttribute("aria-label", "刷新数据");
+
+            var isFirst = !newsData;
+            applyData(data);
+            if (!isFirst) {
+              if (newGen && newGen !== oldGen) toast("已更新到 " + newGen);
+              else toast("已是最新 · " + (newGen || "更新时间未知"));
+            }
+            return data;
+          })
+          .catch(function (err) {
+            if (!opts.silent) {
+              toast("刷新失败：" + err.message);
+              if (!newsData) {
+                statusTip.textContent = "加载失败：" + err.message + "（若直接双击打开文件，请用本地服务器预览）";
+              }
+            }
+            return null;
+          })
+          .then(function (result) {
+            loading = false;
+            refreshBtn.classList.remove("loading");
+            refreshBtn.disabled = false;
+            return result;
+          });
+      }
+
+      refreshBtn.addEventListener("click", function () {
+        // 已静默检测到新数据 → 直接套用，省一次请求
+        if (pendingData) {
+          var d = pendingData;
+          pendingData = null;
+          refreshBtn.classList.remove("has-update");
+          refreshBtn.setAttribute("aria-label", "刷新数据");
+          applyData(d);
+          toast("已更新到 " + (d.generated_at || "最新"));
+          return;
+        }
+        saveScroll();
+        loadData();
+      });
+
+      // 从后台 / 其他 App 切回前台时静默检查一次（30 秒节流）
+      document.addEventListener("visibilitychange", function () {
+        if (document.visibilityState !== "visible") return;
+        var now = Date.now();
+        if (now - lastCheck < 30000) return;
+        lastCheck = now;
+        loadData({ silent: true });
+      });
+
+      // 恢复"只看标记"状态（放在首次渲染前，避免多渲染一次）
+      var savedFilter = "0";
+      try { savedFilter = sessionStorage.getItem(FILTER_KEY) || "0"; } catch (e) {}
+      markedOnly = savedFilter === "1";
+      filterToggle.classList.toggle("on", markedOnly);
+      filterToggle.setAttribute("aria-checked", markedOnly ? "true" : "false");
+
+      // 首次加载
+      loadData();
+    })();
+  </script>
 </body>
 </html>
