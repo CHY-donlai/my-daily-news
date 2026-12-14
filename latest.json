@@ -1,5 +1,1534 @@
 {
   "date": "2026-12-14",
-  "status": "测试数据",
-  "message": "这是一个占位文件，等WorkBuddy跑通后会自动覆盖我！"
+  "generated_at": "2026-12-14 00:07",
+  "sections": [
+    {
+      "title": "国内时政",
+      "color": "#C0392B",
+      "items": [
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328698.shtml",
+          "title": "珍爱和平 砥砺奋进——全国各地举行南京大屠杀死难者国家公祭日悼念活动",
+          "source": "经济日报",
+          "time": "2026-12-13 22:22",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328698.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328696.shtml",
+          "title": "英雄的天空",
+          "source": "经济日报",
+          "time": "2026-12-13 22:21",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328696.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328695.shtml",
+          "title": "农业农村部部署行动应对超强厄尔尼诺",
+          "source": "经济日报",
+          "time": "2026-12-13 22:12",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328695.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328688.shtml",
+          "title": "金湾风正劲 奋飞三十年——写在第十六届中国航展闭幕之际",
+          "source": "经济日报",
+          "time": "2026-12-13 21:09",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328688.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIpLi06bxPxyqtgYnBCf9v261213.shtml",
+          "title": "凝聚精神力量 奋进复兴征程——各地深入开展“强国复兴有我”群众性主题宣传教育活动",
+          "source": "央视新闻",
+          "time": "2026-12-13 20:55",
+          "url": "https://news.cctv.com/2026/12/13/ARTIpLi06bxPxyqtgYnBCf9v261213.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328683.shtml",
+          "title": "超55万人观展 第十六届中国航展落幕",
+          "source": "经济日报",
+          "time": "2026-12-13 20:34",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328683.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328681.shtml",
+          "title": "人民论坛网评 | 把群众“心头事”办成“放心事”",
+          "source": "经济日报",
+          "time": "2026-12-13 20:32",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328681.shtml"
+        },
+        {
+          "id": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629179.html",
+          "title": "不靠献血靠稻田！这种“黄金救命药”，实现吨级产能",
+          "source": "科技日报",
+          "time": "2026-12-13 20:19",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629179.html"
+        },
+        {
+          "id": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629180.html",
+          "title": "南水北调东中线一期工程通水十二周年：数智赋能“中国渠”",
+          "source": "科技日报",
+          "time": "2026-12-13 20:18",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629180.html"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328674.shtml",
+          "title": "以中国式现代化新成就为世界发展提供新机遇——百年变局下高水平对外开放观察",
+          "source": "经济日报",
+          "time": "2026-12-13 20:16",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328674.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTI4Fv0YnvU0ltgJiSmh6CV261213.shtml",
+          "title": "设施农业助力冬季农产品稳产保供",
+          "source": "央视新闻",
+          "time": "2026-12-13 20:10",
+          "url": "https://news.cctv.com/2026/12/13/ARTI4Fv0YnvU0ltgJiSmh6CV261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIQWLCJxRDxPdRJQDRArUB261213.shtml",
+          "title": "第十六届中国航展闭幕",
+          "source": "央视新闻",
+          "time": "2026-12-13 20:10",
+          "url": "https://news.cctv.com/2026/12/13/ARTIQWLCJxRDxPdRJQDRArUB261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTItYnxiZVtWSeXttT1cpJv261213.shtml",
+          "title": "各地举行国家公祭日悼念活动",
+          "source": "央视新闻",
+          "time": "2026-12-13 20:09",
+          "url": "https://news.cctv.com/2026/12/13/ARTItYnxiZVtWSeXttT1cpJv261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIbaKdmX7XnDthspYJiXAQ261213.shtml",
+          "title": "【新思想引领新征程】笃行多边主义 建设共同发展的公正世界",
+          "source": "央视新闻",
+          "time": "2026-12-13 19:49",
+          "url": "https://news.cctv.com/2026/12/13/ARTIbaKdmX7XnDthspYJiXAQ261213.shtml"
+        },
+        {
+          "id": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629163.html",
+          "title": "世界最宽猫道飞架珠江口 狮子洋大桥猫道完成架设",
+          "source": "科技日报",
+          "time": "2026-12-13 18:53",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629163.html"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIBj2Kx8y680JDh1xpQQ5V261213.shtml",
+          "title": "多部门会商调度重点地区重点领域低温雨雪冰冻灾害防范应对工作",
+          "source": "央视新闻",
+          "time": "2026-12-13 18:47",
+          "url": "https://news.cctv.com/2026/12/13/ARTIBj2Kx8y680JDh1xpQQ5V261213.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328669.shtml",
+          "title": "黄河进入本年度封河关键期",
+          "source": "经济日报",
+          "time": "2026-12-13 18:34",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328669.shtml"
+        },
+        {
+          "id": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629154.html",
+          "title": "雨雪冰冻来袭，交通运输部调度重点地区强化主动防御",
+          "source": "科技日报",
+          "time": "2026-12-13 17:59",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629154.html"
+        },
+        {
+          "id": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629146.html",
+          "title": "国家医保局：“个人医保云”推出连续用药管理服务",
+          "source": "科技日报",
+          "time": "2026-12-13 17:51",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629146.html"
+        },
+        {
+          "id": "https://www.news.cn/world/20261213/a07b86a589af44cd9dfb37fe54073c3a/c.html",
+          "title": "G20提出的这项倡议，毛乌素提前交出高分答卷",
+          "source": "新华社",
+          "time": "2026-12-13 16:41",
+          "url": "https://www.news.cn/world/20261213/a07b86a589af44cd9dfb37fe54073c3a/c.html"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328659.shtml",
+          "title": "“小哥公寓”暖“新”更暖心",
+          "source": "经济日报",
+          "time": "2026-12-13 16:37",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328659.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328654.shtml",
+          "title": "罗伟章谈《四千里》：记住，是为了不让悲剧重演",
+          "source": "经济日报",
+          "time": "2026-12-13 15:57",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328654.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328644.shtml",
+          "title": "在希望的田野上感受——文学的力量（文化中国行·人文观察）",
+          "source": "经济日报",
+          "time": "2026-12-13 15:44",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328644.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328641.shtml",
+          "title": "各地重大工程扎实推进",
+          "source": "经济日报",
+          "time": "2026-12-13 15:41",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328641.shtml"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34692097",
+          "title": "卢小青被查，江西省委：坚决拥护党中央决定",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 15:20",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34692097"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34691906",
+          "title": "人民锐评：“师生互扇耳光”辞退教师，舆论为何不买账",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 14:46",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34691906"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIm1NMqQqgu3h4QZqZQpwZ261213.shtml",
+          "title": "把握好“度”与“应对节奏” 农技人员支招科学管护蔬果防寒潮",
+          "source": "央视新闻",
+          "time": "2026-12-13 14:33",
+          "url": "https://news.cctv.com/2026/12/13/ARTIm1NMqQqgu3h4QZqZQpwZ261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIzRbF5WjL9dSPyLkWvf9a261213.shtml",
+          "title": "美丽中国行 | 一片片“海上森林”守着堤岸，护着鱼虾，也等着“远客”！",
+          "source": "央视新闻",
+          "time": "2026-12-13 14:33",
+          "url": "https://news.cctv.com/2026/12/13/ARTIzRbF5WjL9dSPyLkWvf9a261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTITHnM6F9liEkDfcX6zs9B261213.shtml",
+          "title": "多重确定性撑起能源保供底气 人民群众温暖过冬基础扎实",
+          "source": "央视新闻",
+          "time": "2026-12-13 14:33",
+          "url": "https://news.cctv.com/2026/12/13/ARTITHnM6F9liEkDfcX6zs9B261213.shtml"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34691731",
+          "title": "马剑勇已任最高检行政检察厅厅长",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 14:16",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34691731"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTI6HYcYlSdI6mtasQCDCvW261213.shtml",
+          "title": "狮子洋通道主桥猫道完成架设",
+          "source": "央视新闻",
+          "time": "2026-12-13 14:04",
+          "url": "https://news.cctv.com/2026/12/13/ARTI6HYcYlSdI6mtasQCDCvW261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTI8wiVsrHCmsXRrrbLzAi5261213.shtml",
+          "title": "三部门调拨1.5万件中央救灾物资支持豫鄂湘低温雨雪冰冻救灾救助",
+          "source": "央视新闻",
+          "time": "2026-12-13 13:57",
+          "url": "https://news.cctv.com/2026/12/13/ARTI8wiVsrHCmsXRrrbLzAi5261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIu4dgPtn8qfwmLUK3tkj8261213.shtml",
+          "title": "两部门继续联合发布设施农业雪灾和油菜冻害风险预警",
+          "source": "央视新闻",
+          "time": "2026-12-13 13:34",
+          "url": "https://news.cctv.com/2026/12/13/ARTIu4dgPtn8qfwmLUK3tkj8261213.shtml"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34691533",
+          "title": "央视曝光：无处方、“递暗号”，普瑞巴林等成瘾性处方药仍在偷卖",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 13:01",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34691533"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34691571",
+          "title": "黄河进入本年度封河关键期，累计封河长度已达11千米",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 12:48",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34691571"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIi963NhTeDWGpxYEHTPzP261213.shtml",
+          "title": "陆相页岩油开发实现“规模稳产”跨越 成为保障能源安全战略接替“主力”",
+          "source": "央视新闻",
+          "time": "2026-12-13 12:36",
+          "url": "https://news.cctv.com/2026/12/13/ARTIi963NhTeDWGpxYEHTPzP261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTI2LtLn05cHlJksfNUZZsz261213.shtml",
+          "title": "各大主力油气田稳产增产应对用气高峰 为特殊需求留足调峰空间",
+          "source": "央视新闻",
+          "time": "2026-12-13 12:35",
+          "url": "https://news.cctv.com/2026/12/13/ARTI2LtLn05cHlJksfNUZZsz261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIjgCsPwHm4MWzCJm0uRTt261213.shtml",
+          "title": "【让历史说话】那就是一场大屠杀，不容置疑！",
+          "source": "央视新闻",
+          "time": "2026-12-13 12:35",
+          "url": "https://news.cctv.com/2026/12/13/ARTIjgCsPwHm4MWzCJm0uRTt261213.shtml"
+        },
+        {
+          "id": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629047.html",
+          "title": "出差新组合接续驻守“天宫”，空间站有哪些新进展？",
+          "source": "科技日报",
+          "time": "2026-12-13 12:31",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629047.html"
+        },
+        {
+          "id": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629048.html",
+          "title": "拓展临近空间应用 国产新型太阳能无人机亮相航展",
+          "source": "科技日报",
+          "time": "2026-12-13 12:31",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629048.html"
+        },
+        {
+          "id": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629049.html",
+          "title": "科研人员发现石莲属新物种",
+          "source": "科技日报",
+          "time": "2026-12-13 12:31",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629049.html"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIFxJWE9ezyiwokQdt9lwB261213.shtml",
+          "title": "中欧班列“中通道”年内通行超4500列",
+          "source": "央视新闻",
+          "time": "2026-12-13 12:25",
+          "url": "https://news.cctv.com/2026/12/13/ARTIFxJWE9ezyiwokQdt9lwB261213.shtml"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34690850",
+          "title": "在高架下“画春天”的人，聊了聊自己的“来时路”",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 12:15",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34690850"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIMQOwXWqIHLwKou34OGdv261213.shtml",
+          "title": "“为世界共同繁荣注入更多正能量”",
+          "source": "央视新闻",
+          "time": "2026-12-13 11:46",
+          "url": "https://news.cctv.com/2026/12/13/ARTIMQOwXWqIHLwKou34OGdv261213.shtml"
+        },
+        {
+          "id": "https://www.news.cn/world/20261213/53ae83e40d5e47e9a7429b57c6cccb71/c.html",
+          "title": "记者手记丨灯亮着，救助的脚步没有停下",
+          "source": "新华社",
+          "time": "2026-12-13 11:41",
+          "url": "https://www.news.cn/world/20261213/53ae83e40d5e47e9a7429b57c6cccb71/c.html"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34691131",
+          "title": "马上评｜伪造警方公章、冒充央企骗警力，谁在“狂徒末路”？",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 11:05",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34691131"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIFrAcE7z9ZsjGycpasXmZ261213.shtml",
+          "title": "冷如“三九”，两轮大范围雨雪冰冻天气来袭！多部门积极应对",
+          "source": "央视新闻",
+          "time": "2026-12-13 11:02",
+          "url": "https://news.cctv.com/2026/12/13/ARTIFrAcE7z9ZsjGycpasXmZ261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTI9PBytDe1G9qKIIKslgrO261213.shtml",
+          "title": "2027年哪些新惠民举措持续减轻百姓医药负担？ | 解读梳理→",
+          "source": "央视新闻",
+          "time": "2026-12-13 11:02",
+          "url": "https://news.cctv.com/2026/12/13/ARTI9PBytDe1G9qKIIKslgrO261213.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328613.shtml",
+          "title": "医保惠民举措叠加发力 持续减轻百姓医药负担",
+          "source": "经济日报",
+          "time": "2026-12-13 11:02",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328613.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328603.shtml",
+          "title": "中国向世界递出机遇清单",
+          "source": "经济日报",
+          "time": "2026-12-13 10:52",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328603.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328598.shtml",
+          "title": "写在第十三个国家公祭日到来之际",
+          "source": "经济日报",
+          "time": "2026-12-13 10:34",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328598.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328596.shtml",
+          "title": "南京大屠杀死难者国家公祭日：升国旗、下半旗仪式举行",
+          "source": "经济日报",
+          "time": "2026-12-13 10:23",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328596.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIomzO36HOWwkdfVF0DE3H261213.shtml",
+          "title": "侵华日军第七三一部队罪证陈列馆开展国家公祭日悼念活动",
+          "source": "央视新闻",
+          "time": "2026-12-13 10:16",
+          "url": "https://news.cctv.com/2026/12/13/ARTIomzO36HOWwkdfVF0DE3H261213.shtml"
+        },
+        {
+          "id": "https://www.news.cn/fortune/20261213/4e906c6dcb4047988644ca9f10468157/c.html",
+          "title": "权威数读·观中国【12月6日-12月12日】",
+          "source": "新华社",
+          "time": "2026-12-13 09:57",
+          "url": "https://www.news.cn/fortune/20261213/4e906c6dcb4047988644ca9f10468157/c.html"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328543.shtml",
+          "title": "南京大屠杀死难者国家公祭仪式即将举行",
+          "source": "经济日报",
+          "time": "2026-12-13 09:13",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328543.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328517.shtml",
+          "title": "光有3C认证不够了！坐飞机带充电宝要求再升级",
+          "source": "经济日报",
+          "time": "2026-12-13 08:53",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328517.shtml"
+        },
+        {
+          "id": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629018.html",
+          "title": "叩响和平钟，砥砺复兴路——写在第十三个国家公祭日到来之际",
+          "source": "科技日报",
+          "time": "2026-12-13 08:40",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629018.html"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328504.shtml",
+          "title": "国家公祭日：只要记得，这段历史便活着",
+          "source": "经济日报",
+          "time": "2026-12-13 08:21",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328504.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328496.shtml",
+          "title": "不唯论文，学位评价的“指挥棒”之变",
+          "source": "经济日报",
+          "time": "2026-12-13 08:19",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328496.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328485.shtml",
+          "title": "珠海航展第二个公众开放日：观众热情不减",
+          "source": "经济日报",
+          "time": "2026-12-13 07:56",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328485.shtml"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34690278",
+          "title": "让无名烈士墓碑刻上姓名，复旦分子考古团队成功为烈士寻亲",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 07:56",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34690278"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328480.shtml",
+          "title": "面积、单产、总产再次“三增”！一图解读大国粮仓成绩单",
+          "source": "经济日报",
+          "time": "2026-12-13 07:30",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328480.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIiuoDJ9CI2sdHjPozd0FG261213.shtml",
+          "title": "寒潮之下看保供 各大主力油气田稳产增产应对冬季用气高峰",
+          "source": "央视新闻",
+          "time": "2026-12-13 07:22",
+          "url": "https://news.cctv.com/2026/12/13/ARTIiuoDJ9CI2sdHjPozd0FG261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIkD33OOdmYxUz7prxosoC261213.shtml",
+          "title": "来珠海看航空航天展 怎么看到海里去了？",
+          "source": "央视新闻",
+          "time": "2026-12-13 07:16",
+          "url": "https://news.cctv.com/2026/12/13/ARTIkD33OOdmYxUz7prxosoC261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIDGaBEKoqE7j8kIAbKfaC261213.shtml",
+          "title": "自觉做政治上的老实人",
+          "source": "央视新闻",
+          "time": "2026-12-13 07:11",
+          "url": "https://news.cctv.com/2026/12/13/ARTIDGaBEKoqE7j8kIAbKfaC261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIxn2jqd2VcXYKfH3E38As261213.shtml",
+          "title": "受雨雪冰冻天气影响 长三角铁路部分列车将临时停运",
+          "source": "央视新闻",
+          "time": "2026-12-13 07:06",
+          "url": "https://news.cctv.com/2026/12/13/ARTIxn2jqd2VcXYKfH3E38As261213.shtml"
+        },
+        {
+          "id": "https://jingji.cctv.com/2026/12/13/ARTINdIcFU6IUwvL9nrL2TXl261213.shtml",
+          "title": "我国煤层气浅层稳产、深层突破 冬季保供底气更足",
+          "source": "央视新闻",
+          "time": "2026-12-13 06:57",
+          "url": "https://jingji.cctv.com/2026/12/13/ARTINdIcFU6IUwvL9nrL2TXl261213.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328446.shtml",
+          "title": "先把规矩立住，路才越走越宽",
+          "source": "经济日报",
+          "time": "2026-12-13 06:29",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328446.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328444.shtml",
+          "title": "国风引领创业破圈",
+          "source": "经济日报",
+          "time": "2026-12-13 06:27",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328444.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328443.shtml",
+          "title": "到一线解难题",
+          "source": "经济日报",
+          "time": "2026-12-13 06:27",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328443.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328442.shtml",
+          "title": "“阿拉渔民的娘家人”",
+          "source": "经济日报",
+          "time": "2026-12-13 06:26",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328442.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328441.shtml",
+          "title": "赛里木湖有点“甜”",
+          "source": "经济日报",
+          "time": "2026-12-13 06:25",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328441.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328440.shtml",
+          "title": "亲手卷的烤鸭更香吗",
+          "source": "经济日报",
+          "time": "2026-12-13 06:23",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328440.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328439.shtml",
+          "title": "白龙江畔橄榄树",
+          "source": "经济日报",
+          "time": "2026-12-13 06:22",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328439.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328438.shtml",
+          "title": "冬修水利",
+          "source": "经济日报",
+          "time": "2026-12-13 06:20",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328438.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328432.shtml",
+          "title": "发挥争议调解的示范效应",
+          "source": "经济日报",
+          "time": "2026-12-13 06:18",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328432.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328430.shtml",
+          "title": "中国创新红利给世界带来新机遇",
+          "source": "经济日报",
+          "time": "2026-12-13 06:15",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328430.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328424.shtml",
+          "title": "做好“土特产”这篇文章",
+          "source": "经济日报",
+          "time": "2026-12-13 06:12",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328424.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328423.shtml",
+          "title": "一桌美食增香一城品牌",
+          "source": "经济日报",
+          "time": "2026-12-13 06:10",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328423.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328421.shtml",
+          "title": "从随机到精准，水稻育种提速",
+          "source": "经济日报",
+          "time": "2026-12-13 06:03",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328421.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328414.shtml",
+          "title": "良好开局看成效|“追风逐日”绘就绿色图景",
+          "source": "经济日报",
+          "time": "2026-12-13 05:58",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328414.shtml"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34677698",
+          "title": "历史上的今天｜1937年12月13日，日军悍然制造南京大屠杀",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 02:11",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34677698"
+        },
+        {
+          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196080.html",
+          "title": "严守耕地红线 保障粮食安全（总书记的关切·落地的回响）",
+          "source": "人民日报",
+          "time": "2026-12-13",
+          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196080.html"
+        },
+        {
+          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196081.html",
+          "title": "攥紧中国种子 端稳中国饭碗（总书记的关切·落地的回响）",
+          "source": "人民日报",
+          "time": "2026-12-13",
+          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196081.html"
+        },
+        {
+          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196083.html",
+          "title": "​以中国式现代化新成就为世界发展提供新机遇",
+          "source": "人民日报",
+          "time": "2026-12-13",
+          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196083.html"
+        },
+        {
+          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196084.html",
+          "title": "中国航展，跨越三十载的“蓝天之约”",
+          "source": "人民日报",
+          "time": "2026-12-13",
+          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196084.html"
+        }
+      ]
+    },
+    {
+      "title": "国际外交",
+      "color": "#2E5C8A",
+      "items": [
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIYjFJkSbs4BgHvagYonFb261213.shtml",
+          "title": "大国外交最前线丨G20迈阿密峰会召开在即！",
+          "source": "央视新闻",
+          "time": "2026-12-13 22:52",
+          "url": "https://news.cctv.com/2026/12/13/ARTIYjFJkSbs4BgHvagYonFb261213.shtml"
+        },
+        {
+          "id": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629202.html",
+          "title": "G20和APEC到底有什么区别？一分钟告诉你",
+          "source": "科技日报",
+          "time": "2026-12-13 22:34",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629202.html"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328675.shtml",
+          "title": "钟声：以真相守护历史，以正义捍卫和平",
+          "source": "经济日报",
+          "time": "2026-12-13 20:18",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328675.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328673.shtml",
+          "title": "中国侨联海外华文媒体采访活动走进广西",
+          "source": "经济日报",
+          "time": "2026-12-13 20:15",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328673.shtml"
+        },
+        {
+          "id": "https://www.stdaily.com/web/2026-12/13/content_629169.html",
+          "title": "一组镜头，重温习近平主席的G20峰会时间",
+          "source": "科技日报",
+          "time": "2026-12-13 19:23",
+          "url": "https://www.stdaily.com/web/2026-12/13/content_629169.html"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328656.shtml",
+          "title": "“否认日军侵华暴行的人，请来中国看一看”——三名日本青年的心声",
+          "source": "经济日报",
+          "time": "2026-12-13 15:58",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328656.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328653.shtml",
+          "title": "记者手记：从“蒲氏荔枝”到凯特芒，果香里的中美农业交流",
+          "source": "经济日报",
+          "time": "2026-12-13 15:53",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328653.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328652.shtml",
+          "title": "【中国那些事儿】聚焦G20之约：中国务实方案回应全球南方发展关切",
+          "source": "经济日报",
+          "time": "2026-12-13 15:52",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328652.shtml"
+        },
+        {
+          "id": "https://www.news.cn/world/20261213/f7e6dfd80a54487c8e1f4dbd68ae6776/c.html",
+          "title": "日本“新型军国主义”抬头 更显国家公祭日重大意义",
+          "source": "新华社",
+          "time": "2026-12-13 14:48",
+          "url": "https://www.news.cn/world/20261213/f7e6dfd80a54487c8e1f4dbd68ae6776/c.html"
+        },
+        {
+          "id": "https://www.news.cn/world/20261213/b645339a62234c3fad61ae9dcf215c1e/c.html",
+          "title": "从APEC到G20，中国方案汇聚发展合力",
+          "source": "新华社",
+          "time": "2026-12-13 14:47",
+          "url": "https://www.news.cn/world/20261213/b645339a62234c3fad61ae9dcf215c1e/c.html"
+        },
+        {
+          "id": "https://www.news.cn/world/20261213/33a19be353e441c3b72b9c498161b45d/c.html",
+          "title": "“忘记加害历史，可能再次成为加害者”——访日本明治大学教授山田朗",
+          "source": "新华社",
+          "time": "2026-12-13 12:00",
+          "url": "https://www.news.cn/world/20261213/33a19be353e441c3b72b9c498161b45d/c.html"
+        },
+        {
+          "id": "https://www.news.cn/world/20261213/461e63e872b141998378351713a8bbcb/c.html",
+          "title": "菲律宾发生运钞车劫案",
+          "source": "新华社",
+          "time": "2026-12-13 12:00",
+          "url": "https://www.news.cn/world/20261213/461e63e872b141998378351713a8bbcb/c.html"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIqtHFYozwllV0meIpm1T7261213.shtml",
+          "title": "国际人士瞩目中央经济工作会议为世界发展注入稳定性",
+          "source": "央视新闻",
+          "time": "2026-12-13 11:49",
+          "url": "https://news.cctv.com/2026/12/13/ARTIqtHFYozwllV0meIpm1T7261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIJmpvxA2nlU9tNczH4sQo261213.shtml",
+          "title": "“由一代代美中青年接力守护的民间友谊”",
+          "source": "央视新闻",
+          "time": "2026-12-13 11:48",
+          "url": "https://news.cctv.com/2026/12/13/ARTIJmpvxA2nlU9tNczH4sQo261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIbviiZrs1PzMVTkTGRJoR261213.shtml",
+          "title": "抹不掉的侵略历史罪状，藏不住的再军事化野心",
+          "source": "央视新闻",
+          "time": "2026-12-13 11:46",
+          "url": "https://news.cctv.com/2026/12/13/ARTIbviiZrs1PzMVTkTGRJoR261213.shtml"
+        },
+        {
+          "id": "https://www.news.cn/world/20261213/3529db1ee0184869a23b0fca220489b9/c.html",
+          "title": "加拿大与印度宣布完成贸易协定谈判",
+          "source": "新华社",
+          "time": "2026-12-13 11:41",
+          "url": "https://www.news.cn/world/20261213/3529db1ee0184869a23b0fca220489b9/c.html"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328614.shtml",
+          "title": "多国人士表示中国经济稳步前行 为国际社会带来广阔合作前景",
+          "source": "经济日报",
+          "time": "2026-12-13 11:04",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328614.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIh1MGNKRNmEKQZdLyRh2f261213.shtml",
+          "title": "深观察 | 生效前夕生变数 美沙核协议面临搁浅",
+          "source": "央视新闻",
+          "time": "2026-12-13 10:57",
+          "url": "https://news.cctv.com/2026/12/13/ARTIh1MGNKRNmEKQZdLyRh2f261213.shtml"
+        },
+        {
+          "id": "https://www.news.cn/world/20261213/ec651b4a783b46c7b61157e6cf94ef85/c.html",
+          "title": "镜观世界 | 迈阿密掠影",
+          "source": "新华社",
+          "time": "2026-12-13 10:51",
+          "url": "https://www.news.cn/world/20261213/ec651b4a783b46c7b61157e6cf94ef85/c.html"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIxUweHCMNFfCotNFL2jcv261213.shtml",
+          "title": "习近平离京赴迈阿密出席二十国集团领导人第二十一次峰会",
+          "source": "央视新闻",
+          "time": "2026-12-13 10:32",
+          "url": "https://news.cctv.com/2026/12/13/ARTIxUweHCMNFfCotNFL2jcv261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTI5RjXkjOKbxhm6GvYED2v261213.shtml",
+          "title": "俄罗斯副外长：欧洲若不改变 俄欧关系无法回到过去",
+          "source": "央视新闻",
+          "time": "2026-12-13 09:43",
+          "url": "https://news.cctv.com/2026/12/13/ARTI5RjXkjOKbxhm6GvYED2v261213.shtml"
+        },
+        {
+          "id": "https://www.news.cn/world/20261213/2ad74cde15684c60a5ad4cb3165aa306/c.html",
+          "title": "“南京大屠杀”正在日本消失",
+          "source": "新华社",
+          "time": "2026-12-13 09:39",
+          "url": "https://www.news.cn/world/20261213/2ad74cde15684c60a5ad4cb3165aa306/c.html"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIET0T4RSxDmfmOq4f0xnn261213.shtml",
+          "title": "一见·聚焦发展，“G20时间”的中国声音",
+          "source": "央视新闻",
+          "time": "2026-12-13 08:42",
+          "url": "https://news.cctv.com/2026/12/13/ARTIET0T4RSxDmfmOq4f0xnn261213.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328495.shtml",
+          "title": "锚定合作初心 笃行多边主义（寰宇平）",
+          "source": "经济日报",
+          "time": "2026-12-13 08:17",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328495.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328487.shtml",
+          "title": "法国博瓦勒动物园为大熊猫双胞胎举行欢送仪式",
+          "source": "经济日报",
+          "time": "2026-12-13 07:58",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328487.shtml"
+        },
+        {
+          "id": "https://www.news.cn/world/20261213/c86fb4a08e4844c8b9599ddc081627fc/c.html",
+          "title": "100秒带你看马东铁",
+          "source": "新华社",
+          "time": "2026-12-13 07:56",
+          "url": "https://www.news.cn/world/20261213/c86fb4a08e4844c8b9599ddc081627fc/c.html"
+        },
+        {
+          "id": "https://www.news.cn/world/20261213/50069bf8bfd747b1b2339c4b4dba8839/c.html",
+          "title": "以特拉维夫同时举行支持新政府集会和反新政府示威",
+          "source": "新华社",
+          "time": "2026-12-13 07:08",
+          "url": "https://www.news.cn/world/20261213/50069bf8bfd747b1b2339c4b4dba8839/c.html"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTI5Nh6HBvrOGS0nG58qBct261213.shtml",
+          "title": "伊朗称一架美军MQ-9无人机在布什尔以南被击落",
+          "source": "央视新闻",
+          "time": "2026-12-13 06:34",
+          "url": "https://news.cctv.com/2026/12/13/ARTI5Nh6HBvrOGS0nG58qBct261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIcYBrpMh1HlJ6efU8ceiC261213.shtml",
+          "title": "特朗普签署短期拨款法案 避免美国政府停摆",
+          "source": "央视新闻",
+          "time": "2026-12-13 06:33",
+          "url": "https://news.cctv.com/2026/12/13/ARTIcYBrpMh1HlJ6efU8ceiC261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIMGxt5wRlfQb7kTNBGoTd261213.shtml",
+          "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
+          "source": "央视新闻",
+          "time": "2026-12-13 06:23",
+          "url": "https://news.cctv.com/2026/12/13/ARTIMGxt5wRlfQb7kTNBGoTd261213.shtml"
+        },
+        {
+          "id": "https://www.news.cn/world/20261213/de30182e8e5c4d589d8ad4e79f85e3d0/c.html",
+          "title": "也门海岸警卫队：胡塞武装袭击其总部造成人员伤亡",
+          "source": "新华社",
+          "time": "2026-12-13 05:31",
+          "url": "https://www.news.cn/world/20261213/de30182e8e5c4d589d8ad4e79f85e3d0/c.html"
+        },
+        {
+          "id": "https://www.news.cn/world/20261213/3788de1d851a4576b9787f0de6ad68b6/c.html",
+          "title": "塞尔维亚军工厂爆炸已致11人死亡 全国将哀悼三天",
+          "source": "新华社",
+          "time": "2026-12-13 01:03",
+          "url": "https://www.news.cn/world/20261213/3788de1d851a4576b9787f0de6ad68b6/c.html"
+        }
+      ]
+    },
+    {
+      "title": "财经政策",
+      "color": "#1E7A46",
+      "items": [
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTI29Mm5l5xO8Vva8iUl7PM261213.shtml",
+          "title": "提质增效，明年乡村特色产业将迎新发展",
+          "source": "央视新闻",
+          "time": "2026-12-13 20:56",
+          "url": "https://news.cctv.com/2026/12/13/ARTI29Mm5l5xO8Vva8iUl7PM261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIJ8gG5l5ktaTGxAQ7oMuR261213.shtml",
+          "title": "把握主动锐意进取做好明年经济工作——中央经济工作会议激励社会各界实干笃行谱新篇",
+          "source": "央视新闻",
+          "time": "2026-12-13 20:56",
+          "url": "https://news.cctv.com/2026/12/13/ARTIJ8gG5l5ktaTGxAQ7oMuR261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIvjFolk1QTbWA0g73BCrh261213.shtml",
+          "title": "着力推动经济转型发展——论学习贯彻中央经济工作会议精神",
+          "source": "央视新闻",
+          "time": "2026-12-13 20:54",
+          "url": "https://news.cctv.com/2026/12/13/ARTIvjFolk1QTbWA0g73BCrh261213.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328682.shtml",
+          "title": "【好评中国】14亿人的“购物车”，就是最大的确定性",
+          "source": "经济日报",
+          "time": "2026-12-13 20:32",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328682.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328680.shtml",
+          "title": "中央定调楼市股市，同提一个字",
+          "source": "经济日报",
+          "time": "2026-12-13 20:30",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328680.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328678.shtml",
+          "title": "【理响中国】推动经济持续向新向优向好发展",
+          "source": "经济日报",
+          "time": "2026-12-13 20:30",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328678.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTItmyrbQKKFLOuXKzqXRm4261213.shtml",
+          "title": "把握主动 实干担当 奋力开创高质量发展新局面——中央经济工作会议精神引发热烈反响",
+          "source": "央视新闻",
+          "time": "2026-12-13 19:55",
+          "url": "https://news.cctv.com/2026/12/13/ARTItmyrbQKKFLOuXKzqXRm4261213.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328668.shtml",
+          "title": "聚焦中央经济工作会议·反响｜以实干实效扎实推进中国式现代化——中央经济工作会议激励广大干部群众砥砺奋进启新程",
+          "source": "经济日报",
+          "time": "2026-12-13 18:29",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328668.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIilYRjRBQyU6eFIrmXllz261213.shtml",
+          "title": "中国“入世”25周年 | 跨越山海的不只货物 还有开放的中国与世界同行的承诺",
+          "source": "央视新闻",
+          "time": "2026-12-13 18:05",
+          "url": "https://news.cctv.com/2026/12/13/ARTIilYRjRBQyU6eFIrmXllz261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTImRi0s9vbD3GV90nBy0yr261213.shtml",
+          "title": "挑战复杂工艺！“墩墩家族”跑起来 顶流冬奥IP给“悦己消费”再添把火",
+          "source": "央视新闻",
+          "time": "2026-12-13 18:04",
+          "url": "https://news.cctv.com/2026/12/13/ARTImRi0s9vbD3GV90nBy0yr261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTI6IpsY8j76nyJdKXgLyFG261213.shtml",
+          "title": "解读观察 | 这篇400多字的通稿 字字连着百姓“钱袋子”",
+          "source": "央视新闻",
+          "time": "2026-12-13 18:04",
+          "url": "https://news.cctv.com/2026/12/13/ARTI6IpsY8j76nyJdKXgLyFG261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIWE6L8DzFjDcQFBbsj8B6261213.shtml",
+          "title": "航空科技加速“奔跑”稳步腾飞 多环节聚拢成链走向产业赛道",
+          "source": "央视新闻",
+          "time": "2026-12-13 18:04",
+          "url": "https://news.cctv.com/2026/12/13/ARTIWE6L8DzFjDcQFBbsj8B6261213.shtml"
+        },
+        {
+          "id": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629153.html",
+          "title": "不止代步 中国新能源汽车拓展多元生活场景",
+          "source": "科技日报",
+          "time": "2026-12-13 17:59",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629153.html"
+        },
+        {
+          "id": "https://www.news.cn/fortune/20261213/1a7e04f8342f4cf4a84bb24f7a420dc2/c.html",
+          "title": "老工序赋新智 新集群促增长——广西制造业一线见闻",
+          "source": "新华社",
+          "time": "2026-12-13 16:25",
+          "url": "https://www.news.cn/fortune/20261213/1a7e04f8342f4cf4a84bb24f7a420dc2/c.html"
+        },
+        {
+          "id": "https://finance.ce.cn/stock/gsgdbd/202612/t20261213_3328647.shtml",
+          "title": "尚航科技终止北交所IPO 原拟募资4亿元国泰海通保荐",
+          "source": "经济日报",
+          "time": "2026-12-13 15:46",
+          "url": "https://finance.ce.cn/stock/gsgdbd/202612/t20261213_3328647.shtml"
+        },
+        {
+          "id": "https://finance.ce.cn/stock/gsgdbd/202612/t20261213_3328645.shtml",
+          "title": "东实环境终止北交所IPO 原拟募资2.4亿元东莞证券保荐",
+          "source": "经济日报",
+          "time": "2026-12-13 15:46",
+          "url": "https://finance.ce.cn/stock/gsgdbd/202612/t20261213_3328645.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328650.shtml",
+          "title": "【学习贯彻五中全会精神在基层】北京西城：党建引领 靠前服务 助力经济高质量发展 广东广州：回应群众关切 努力提升医疗服务质量",
+          "source": "经济日报",
+          "time": "2026-12-13 15:45",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328650.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328643.shtml",
+          "title": "定调2027 中国经济这样干丨稳就业就是稳岗位、稳收入、稳预期",
+          "source": "经济日报",
+          "time": "2026-12-13 15:43",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328643.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328639.shtml",
+          "title": "财经老王丨26万亿资金流向“六张网” 你的机会在哪里？",
+          "source": "经济日报",
+          "time": "2026-12-13 15:38",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328639.shtml"
+        },
+        {
+          "id": "https://finance.ce.cn/bank12/scroll/202612/t20261213_3328637.shtml",
+          "title": "临川浦发村镇银行违规放贷被罚 某高管被取消任职资格",
+          "source": "经济日报",
+          "time": "2026-12-13 15:36",
+          "url": "https://finance.ce.cn/bank12/scroll/202612/t20261213_3328637.shtml"
+        },
+        {
+          "id": "https://www.news.cn/fortune/20261213/9503e909256b4b1da37a63738f6459e2/c.html",
+          "title": "订单故事汇｜需求细化，整理收纳师的订单变了",
+          "source": "新华社",
+          "time": "2026-12-13 15:29",
+          "url": "https://www.news.cn/fortune/20261213/9503e909256b4b1da37a63738f6459e2/c.html"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIlVCRHm5tUCsZGc9GNAZY261213.shtml",
+          "title": "航展“搭台”消费“唱戏” 展会流量就地转化成消费热潮",
+          "source": "央视新闻",
+          "time": "2026-12-13 14:34",
+          "url": "https://news.cctv.com/2026/12/13/ARTIlVCRHm5tUCsZGc9GNAZY261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIpc4vJpioX6n1jJNW2MZ9261213.shtml",
+          "title": "“六张网”，26万亿元！看懂，找到属于自己的机会！",
+          "source": "央视新闻",
+          "time": "2026-12-13 14:33",
+          "url": "https://news.cctv.com/2026/12/13/ARTIpc4vJpioX6n1jJNW2MZ9261213.shtml"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34691796",
+          "title": "中央经济工作会议加力稳预期，多家沪市公司谋划经营新布局",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 14:21",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34691796"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34691355",
+          "title": "AI对传统密码体系挑战提前显现：院士呼吁加快研发，企业探索“量子+AI”",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 14:18",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34691355"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34691460",
+          "title": "中央经济工作会议释放积极信号，5家创业板公司详解产业部署",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 14:05",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34691460"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34691734",
+          "title": "百亿煤企冀中能源及第二大股东同日被立案，涉未按规定披露关联交易",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 13:53",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34691734"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34691470",
+          "title": "上海跨年迎新消费季启动，消费券、国补、区补叠加商场大促",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 13:28",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34691470"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34690021",
+          "title": "会计江湖｜智能体应用：做抓住“缰绳”的人",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 12:55",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34690021"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34691462",
+          "title": "天齐锂业澳大利亚反避税审查新节点：优先方案潜在补税2.39亿澳元",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 12:54",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34691462"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34691565",
+          "title": "第十六届中国航展落幕，签订总值约2980亿元合作协议",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 12:53",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34691565"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34691463",
+          "title": "铁矿石连续十年进口规模达10亿吨，行业：共建公平、透明、可持续的市场新秩序",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 12:52",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34691463"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTITpPV8zsDTeAJmNJ4c8NW261213.shtml",
+          "title": "机器人“闻”出味道 新一代国产传感器加速赋能多元场景",
+          "source": "央视新闻",
+          "time": "2026-12-13 12:35",
+          "url": "https://news.cctv.com/2026/12/13/ARTITpPV8zsDTeAJmNJ4c8NW261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIjN5cIKGLeC5RZlGs7wVa261213.shtml",
+          "title": "邮轮产业再添新业态 无目的地海上游常态化开行丰富休闲度假需求",
+          "source": "央视新闻",
+          "time": "2026-12-13 12:35",
+          "url": "https://news.cctv.com/2026/12/13/ARTIjN5cIKGLeC5RZlGs7wVa261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIuoBhLFnM52Ng3q21fyql261213.shtml",
+          "title": "跟着冰雪“热力图”沉浸式“追雪游” 玩法上“新”引爆冬日消费热潮",
+          "source": "央视新闻",
+          "time": "2026-12-13 11:02",
+          "url": "https://news.cctv.com/2026/12/13/ARTIuoBhLFnM52Ng3q21fyql261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIgltPX7OWKzUXSImAKqbi261213.shtml",
+          "title": "定调2027，技术惠民、科技向善 让百姓享受科技发展红利",
+          "source": "央视新闻",
+          "time": "2026-12-13 11:02",
+          "url": "https://news.cctv.com/2026/12/13/ARTIgltPX7OWKzUXSImAKqbi261213.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328612.shtml",
+          "title": "聚焦中央经济工作会议｜宏观政策取向中首次单独强调“就业优先”",
+          "source": "经济日报",
+          "time": "2026-12-13 11:01",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328612.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328610.shtml",
+          "title": "民航产业展区看点十足 国产产业链上下游配套成果集中展示",
+          "source": "经济日报",
+          "time": "2026-12-13 10:58",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328610.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328609.shtml",
+          "title": "2027年金融工作定调！三个信号关系你我钱袋子",
+          "source": "经济日报",
+          "time": "2026-12-13 10:54",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328609.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328602.shtml",
+          "title": "多项举措推动经济持续向新向优向好",
+          "source": "经济日报",
+          "time": "2026-12-13 10:50",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328602.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328599.shtml",
+          "title": "AI如何影响就业和经济？人民日报透视中国经济热点专访",
+          "source": "经济日报",
+          "time": "2026-12-13 10:36",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328599.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328597.shtml",
+          "title": "焦点访谈｜谋篇布局明年经济工作 领会这“六个重大问题”",
+          "source": "经济日报",
+          "time": "2026-12-13 10:31",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328597.shtml"
+        },
+        {
+          "id": "https://finance.ce.cn/jjpd/jjpdgd/202612/t20261213_3328566.shtml",
+          "title": "嘉实京东REIT首次扩募获批｜仓网织就，双网启新",
+          "source": "经济日报",
+          "time": "2026-12-13 10:01",
+          "url": "https://finance.ce.cn/jjpd/jjpdgd/202612/t20261213_3328566.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328531.shtml",
+          "title": "中央经济工作会议两次提到\"六张网\"，释放了哪些信号？",
+          "source": "经济日报",
+          "time": "2026-12-13 09:00",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328531.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328529.shtml",
+          "title": "千万辆出口背后 看动力电池如何把整条产业链带向全球",
+          "source": "经济日报",
+          "time": "2026-12-13 08:58",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328529.shtml"
+        },
+        {
+          "id": "https://finance.ce.cn/stock/gsgdbd/202612/t20261213_3328527.shtml",
+          "title": "宝利国际拟3.14亿元控股创凯智能 切入光通信精密装备赛道",
+          "source": "经济日报",
+          "time": "2026-12-13 08:57",
+          "url": "https://finance.ce.cn/stock/gsgdbd/202612/t20261213_3328527.shtml"
+        },
+        {
+          "id": "https://finance.ce.cn/stock/gsgdbd/202612/t20261213_3328525.shtml",
+          "title": "1217亿元 国有大行大手笔分红来了",
+          "source": "经济日报",
+          "time": "2026-12-13 08:56",
+          "url": "https://finance.ce.cn/stock/gsgdbd/202612/t20261213_3328525.shtml"
+        },
+        {
+          "id": "https://finance.ce.cn/stock/gsgdbd/202612/t20261213_3328521.shtml",
+          "title": "161家机构“盯”上这家公司！机构看好人形机器人等方向",
+          "source": "经济日报",
+          "time": "2026-12-13 08:55",
+          "url": "https://finance.ce.cn/stock/gsgdbd/202612/t20261213_3328521.shtml"
+        },
+        {
+          "id": "https://finance.ce.cn/stock/gsgdbd/202612/t20261213_3328519.shtml",
+          "title": "港股IPO募资额有望创近五年新高 “A+H”公司进一步扩容",
+          "source": "经济日报",
+          "time": "2026-12-13 08:54",
+          "url": "https://finance.ce.cn/stock/gsgdbd/202612/t20261213_3328519.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328515.shtml",
+          "title": "“订单排到明年3月”！百亿级市场，“机”会来了→",
+          "source": "经济日报",
+          "time": "2026-12-13 08:51",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328515.shtml"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34677960",
+          "title": "航展观察｜eVTOL越造越大，主机厂开始替客户算起运营账",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 07:59",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34677960"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIS7JY1QhVL3qgDYQHtVEP261213.shtml",
+          "title": "新场景新业态 北方冰雪游持续升温",
+          "source": "央视新闻",
+          "time": "2026-12-13 07:07",
+          "url": "https://news.cctv.com/2026/12/13/ARTIS7JY1QhVL3qgDYQHtVEP261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIz4BRSbJOz5vQxwXLSZV3261213.shtml",
+          "title": "定调2027 中国经济这样干",
+          "source": "央视新闻",
+          "time": "2026-12-13 07:04",
+          "url": "https://news.cctv.com/2026/12/13/ARTIz4BRSbJOz5vQxwXLSZV3261213.shtml"
+        },
+        {
+          "id": "https://jingji.cctv.com/2026/12/13/ARTIVOU8xHXG90ebszRf3eck261213.shtml",
+          "title": "汽车出口、海上风电持续领跑 一组数据看经济蓬勃新动能",
+          "source": "央视新闻",
+          "time": "2026-12-13 06:32",
+          "url": "https://jingji.cctv.com/2026/12/13/ARTIVOU8xHXG90ebszRf3eck261213.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328445.shtml",
+          "title": "巴菲特身后名留待市场评说",
+          "source": "经济日报",
+          "time": "2026-12-13 06:29",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328445.shtml"
+        },
+        {
+          "id": "https://jingji.cctv.com/2026/12/13/ARTIT3zzWZcenAv0NTOEBMIJ261213.shtml",
+          "title": "财政部明年将发行超长期特别国债 支持“两重”建设“两新”工作",
+          "source": "央视新闻",
+          "time": "2026-12-13 06:27",
+          "url": "https://jingji.cctv.com/2026/12/13/ARTIT3zzWZcenAv0NTOEBMIJ261213.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328431.shtml",
+          "title": "未来产业是塑造长期竞争优势的关键",
+          "source": "经济日报",
+          "time": "2026-12-13 06:15",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328431.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328428.shtml",
+          "title": "“火锅在家吃”带来行业新课题",
+          "source": "经济日报",
+          "time": "2026-12-13 06:14",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328428.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328417.shtml",
+          "title": "“大戏上团播”走出消费新路",
+          "source": "经济日报",
+          "time": "2026-12-13 05:58",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328417.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328412.shtml",
+          "title": "经济日报评论员：推动经济持续向新向优向好发展——论学习贯彻中央经济工作会议精神",
+          "source": "经济日报",
+          "time": "2026-12-13 05:58",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328412.shtml"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34688541",
+          "title": "150亿元！超一半将投向三大先导产业：临港集团亮出产业投资“路线图”",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 00:38",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34688541"
+        },
+        {
+          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196082.html",
+          "title": "着力推动经济转型发展",
+          "source": "人民日报",
+          "time": "2026-12-13",
+          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196082.html"
+        }
+      ]
+    },
+    {
+      "title": "地方新闻",
+      "color": "#D35400",
+      "items": [
+        {
+          "id": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629194.html",
+          "title": "湖北舰公众开放落幕，观众眼里全是不舍",
+          "source": "科技日报",
+          "time": "2026-12-13 22:31",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629194.html"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328677.shtml",
+          "title": "“一张床”托起在城市打拼的人",
+          "source": "经济日报",
+          "time": "2026-12-13 20:28",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328677.shtml"
+        },
+        {
+          "id": "https://www.news.cn/fortune/20261213/1f8b68f7d4f241478088d6f4864f67f2/c.html",
+          "title": "中广核浙江三澳核电项目2号机组首次并网发电",
+          "source": "新华社",
+          "time": "2026-12-13 19:30",
+          "url": "https://www.news.cn/fortune/20261213/1f8b68f7d4f241478088d6f4864f67f2/c.html"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTInSUYWRNQVEUl3JtNoECd261213.shtml",
+          "title": "好一朵山茶花！一部“村剧”让“老手艺”重新被看见",
+          "source": "央视新闻",
+          "time": "2026-12-13 18:24",
+          "url": "https://news.cctv.com/2026/12/13/ARTInSUYWRNQVEUl3JtNoECd261213.shtml"
+        },
+        {
+          "id": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629145.html",
+          "title": "海军三艘舰艇结束航展任务离开广东珠海",
+          "source": "科技日报",
+          "time": "2026-12-13 17:50",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629145.html"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328662.shtml",
+          "title": "粤黔跨省医疗机构检验结果互认工作启动",
+          "source": "经济日报",
+          "time": "2026-12-13 17:04",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328662.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328657.shtml",
+          "title": "香港特区政府举行南京大屠杀死难者国家公祭日纪念仪式",
+          "source": "经济日报",
+          "time": "2026-12-13 16:23",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328657.shtml"
+        },
+        {
+          "id": "https://www.news.cn/fortune/20261213/ee5fe5ca626f4ca2a7e13bec06dfbf80/c.html",
+          "title": "内蒙古策克口岸年度通关过货量突破3500万吨",
+          "source": "新华社",
+          "time": "2026-12-13 15:41",
+          "url": "https://www.news.cn/fortune/20261213/ee5fe5ca626f4ca2a7e13bec06dfbf80/c.html"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328633.shtml",
+          "title": "澳门特区政府举行公祭仪式悼念南京大屠杀死难者",
+          "source": "经济日报",
+          "time": "2026-12-13 15:32",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328633.shtml"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34692106",
+          "title": "违规销售成瘾性处方药，苏州市同里镇涉事药店被立案调查",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 15:29",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34692106"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34690575",
+          "title": "网友留言希望建公交线路首末站驾驶员休息驿站，山东潍坊回复",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 12:47",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34690575"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTI3IwvoZ2FJ2ADCocmVh22261213.shtml",
+          "title": "美丽中国行丨这个候鸟季 深圳是如何成为“候鸟天堂”的？",
+          "source": "央视新闻",
+          "time": "2026-12-13 12:25",
+          "url": "https://news.cctv.com/2026/12/13/ARTI3IwvoZ2FJ2ADCocmVh22261213.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIB85bzIoXah1gj0P5gS00261213.shtml",
+          "title": "暴雪蓝色预警：安徽云南西藏等地局地有暴雪",
+          "source": "央视新闻",
+          "time": "2026-12-13 11:14",
+          "url": "https://news.cctv.com/2026/12/13/ARTIB85bzIoXah1gj0P5gS00261213.shtml"
+        },
+        {
+          "id": "https://www.thepaper.cn/newsDetail_forward_34690716",
+          "title": "陕西汉中：一初中生体测后离世，多部门介入处理",
+          "source": "澎湃新闻",
+          "time": "2026-12-13 11:09",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34690716"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328615.shtml",
+          "title": "没有平原的贵州，为何遍地是“坝”",
+          "source": "经济日报",
+          "time": "2026-12-13 11:07",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328615.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIWO78awUWBVYEoQBDoUId261213.shtml",
+          "title": "一字之差，优惠力度更大！福建平潭主岛实施货物“一线”放开“二线”管住",
+          "source": "央视新闻",
+          "time": "2026-12-13 11:03",
+          "url": "https://news.cctv.com/2026/12/13/ARTIWO78awUWBVYEoQBDoUId261213.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328530.shtml",
+          "title": "黑龙江对俄农业结硕果 累计回运1500多万吨大豆",
+          "source": "经济日报",
+          "time": "2026-12-13 08:59",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328530.shtml"
+        },
+        {
+          "id": "https://news.cctv.com/2026/12/13/ARTIRSyffqN8Nva1qaJquGoL261213.shtml",
+          "title": "从“一线”放宽到“一线”放开 平潭开放融合增加新动力",
+          "source": "央视新闻",
+          "time": "2026-12-13 07:20",
+          "url": "https://news.cctv.com/2026/12/13/ARTIRSyffqN8Nva1qaJquGoL261213.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328476.shtml",
+          "title": "海南热带雨林国家公园的生态实践",
+          "source": "经济日报",
+          "time": "2026-12-13 06:50",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328476.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328435.shtml",
+          "title": "扎根香港深耕旅游市场",
+          "source": "经济日报",
+          "time": "2026-12-13 06:19",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328435.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328434.shtml",
+          "title": "一场展会联动两座城市",
+          "source": "经济日报",
+          "time": "2026-12-13 06:19",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328434.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328427.shtml",
+          "title": "广西协同发展新质生产力——既有硬技术又有软服务",
+          "source": "经济日报",
+          "time": "2026-12-13 06:13",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328427.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328422.shtml",
+          "title": "贵州册亨：糯米蕉熟笑满盘江",
+          "source": "经济日报",
+          "time": "2026-12-13 06:06",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328422.shtml"
+        },
+        {
+          "id": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328419.shtml",
+          "title": "“问题小区”找回信任——上海市杨浦区韵都城小区打造透明物业新样本",
+          "source": "经济日报",
+          "time": "2026-12-13 06:03",
+          "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261213_3328419.shtml"
+        },
+        {
+          "id": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196085.html",
+          "title": "我国新增4个“最佳旅游乡村”",
+          "source": "人民日报",
+          "time": "2026-12-13",
+          "url": "http://paper.people.com.cn/rmrb/pc/content/202612/13/content_30196085.html"
+        }
+      ]
+    },
+    {
+      "title": "部委政策",
+      "color": "#6C3483",
+      "items": [
+        {
+          "id": "https://www.mee.gov.cn/ywdt/spxw/202612/t20261213_1189291.shtml",
+          "title": "视频 | 我国首个饮用水水源地水质国标发布（央视《新闻联播》）",
+          "source": "生态环境部",
+          "time": "2026-12-13 21:13",
+          "url": "https://www.mee.gov.cn/ywdt/spxw/202612/t20261213_1189291.shtml"
+        },
+        {
+          "id": "http://www.moa.gov.cn/xw/zwdt/202612/t20261213_6490204.htm",
+          "title": "农业农村部部署推进应对超强厄尔尼诺夺农业丰收行动",
+          "source": "农业农村部",
+          "time": "2026-12-13 20:40",
+          "url": "http://www.moa.gov.cn/xw/zwdt/202612/t20261213_6490204.htm"
+        },
+        {
+          "id": "https://www.mem.gov.cn/xw/bndt/202612/t20261213_742491.shtml",
+          "title": "国家防减救灾委办公室、应急管理部会商调度重点地区重点领域低温雨雪冰冻灾害防范应对工作",
+          "source": "应急管理部",
+          "time": "2026-12-13 18:18",
+          "url": "https://www.mem.gov.cn/xw/bndt/202612/t20261213_742491.shtml"
+        },
+        {
+          "id": "http://www.mod.gov.cn/gfbw/qwfb/yw_214049/16505618.html",
+          "title": "中央经济工作会议激励广大干部群众砥砺奋进启新程",
+          "source": "国防部",
+          "time": "2026-12-13 18:17",
+          "url": "http://www.mod.gov.cn/gfbw/qwfb/yw_214049/16505618.html"
+        },
+        {
+          "id": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261213_742476.shtml",
+          "title": "国家防减救灾委办公室、应急管理部会同国家粮食和储备局调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作",
+          "source": "应急管理部",
+          "time": "2026-12-13 14:20",
+          "url": "https://www.mem.gov.cn/xw/yjglbgzdt/202612/t20261213_742476.shtml"
+        },
+        {
+          "id": "http://www.mod.gov.cn/gfbw/qwfb/yw_214049/16505576.html",
+          "title": "中共中央、国务院在南京举行2026年南京大屠杀死难者国家公祭仪式 刘国中出席并讲话",
+          "source": "国防部",
+          "time": "2026-12-13 12:31",
+          "url": "http://www.mod.gov.cn/gfbw/qwfb/yw_214049/16505576.html"
+        },
+        {
+          "id": "http://www.mnr.gov.cn/dt/ywbb/202612/t20261213_2944807.html",
+          "title": "自然资源部党组召开会议 深入学习习近平总书记关于自然资源工作重要论述 传达学习中央经济工作会议精神 研究贯彻落实工作",
+          "source": "自然资源部",
+          "time": "2026-12-13 11:45",
+          "url": "http://www.mnr.gov.cn/dt/ywbb/202612/t20261213_2944807.html"
+        },
+        {
+          "id": "http://www.mnr.gov.cn/dt/ywbb/202612/t20261213_2944804.html",
+          "title": "2026年全国国土空间规划年会在武汉举办",
+          "source": "自然资源部",
+          "time": "2026-12-13 11:43",
+          "url": "http://www.mnr.gov.cn/dt/ywbb/202612/t20261213_2944804.html"
+        },
+        {
+          "id": "https://www.mee.gov.cn/ywdt/hjywnews/202612/t20261213_1189290.shtml",
+          "title": "生态环境部一周要闻（12.6—12.12）",
+          "source": "生态环境部",
+          "time": "2026-12-13 08:38",
+          "url": "https://www.mee.gov.cn/ywdt/hjywnews/202612/t20261213_1189290.shtml"
+        }
+      ]
+    }
+  ]
 }
